@@ -1,10 +1,10 @@
-package vn.iostar;
+package vn.iotstar;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class DemoC5S7ApplicationTests {
+class Baitap10ApplicationTests {
 
 	@Test
 	void contextLoads() {
